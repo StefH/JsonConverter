@@ -13,11 +13,11 @@ public class DateTestModel
     public string DateString { get; set; } = string.Empty;
 }
 
-public class UnitTest1
+public class SystemTextJsonConverterTests
 {
     private readonly SystemTextJsonConverter _sut;
 
-    public UnitTest1()
+    public SystemTextJsonConverterTests()
     {
         _sut = new SystemTextJsonConverter();
     }

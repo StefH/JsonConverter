@@ -9,11 +9,11 @@ using Newtonsoft.Json.Linq;
 
 namespace JsonConverter.Newtonsoft.Json.Tests;
 
-public class UnitTest1
+public class NewtonsoftJsonConverterTests
 {
     private readonly NewtonsoftJsonConverter _sut;
 
-    public UnitTest1()
+    public NewtonsoftJsonConverterTests()
     {
         _sut = new NewtonsoftJsonConverter();
     }
