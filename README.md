@@ -9,6 +9,7 @@ Common interface + implementation for Json Converters:
 - [XUtf8Json](https://github.com/geeking/Utf8Json)
 - [ServiceStack.Text](https://docs.servicestack.net/json-format)
 - [Argon](https://github.com/SimonCropp/Argon)
+- [Odinson](https://github.com/zion-sati/Odinson)
 
 ## NuGets
 
@@ -23,6 +24,7 @@ Common interface + implementation for Json Converters:
 | **JsonConverter.XUtf8Json** | [![NuGet Badge](https://img.shields.io/nuget/v/JsonConverter.XUtf8Json)](https://www.nuget.org/packages/JsonConverter.XUtf8Json)
 | **JsonConverter.ServiceStack.Text** | [![NuGet Badge](https://img.shields.io/nuget/v/JsonConverter.ServiceStack.Text)](https://www.nuget.org/packages/JsonConverter.ServiceStack.Text)
 | **JsonConverter.Argon** | [![NuGet Badge](https://img.shields.io/nuget/v/JsonConverter.Argon)](https://www.nuget.org/packages/JsonConverter.Argon)
+| **JsonConverter.Odinson** | [![NuGet Badge](https://img.shields.io/nuget/v/JsonConverter.Odinson)](https://www.nuget.org/packages/JsonConverter.Odinson)
 
 
 ## Interfaces
